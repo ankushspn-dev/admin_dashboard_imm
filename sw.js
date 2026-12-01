@@ -1,6 +1,6 @@
 // Immunization Dashboard - phone app helper (made by the dashboard script; upload it with index.html every month).
 // Keeps a copy of the dashboard on the phone, so it opens without internet, and tells the page when a newer one is uploaded.
-const VERSION = 'caf484a33000';
+const VERSION = '779ede6dd8d3';
 const APP = 'admin';
 const CACHE = 'imm-dashboard-' + APP + '-' + VERSION;
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
